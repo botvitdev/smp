@@ -1,13 +1,13 @@
 name = "Continuity: NeoForged"
-filename = "ContinuityNeoForge-3.0.15-1.21.1.jar"
-side = "both"
+filename = "ContinuityNeoForge-3.0.15+1.21.1.jar"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "0ea8b573acc1dd0eb4035bf7eb00ddb29e753c6b"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/AOAMhINn/versions/ZVvS4G6l/ContinuityNeoForge-3.0.15%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "cacc30c6fcd28fd9c92c851f081dd716d56476589de5a09cec4fad17978f817ff91fe0b40f23805de169508212aaef20739acd2a108c2a4dae07834ab9f56b35"
 
 [update]
-[update.curseforge]
-file-id = 10252125
-project-id = 1679396
+[update.modrinth]
+mod-id = "AOAMhINn"
+version = "ZVvS4G6l"

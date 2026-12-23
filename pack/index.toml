@@ -1,13 +1,26 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/f3-backport-client.toml"
+hash = "3ba0ea76b7f6c1f8b203441522aab46892ae60adff0615ce9ed7b6cfd2993e62"
+
+[[files]]
+file = "config/immersiveoverlays.json"
+hash = "049b24bd11cb2d049086b89056072372685253647a5d51db00ab6c018076641d"
+
+[[files]]
+file = "mods/asphodel-api.pw.toml"
+hash = "9037d07097047c86ac09662ae6f85d5eb4c6f038b94482a0348e201799d8d1d4"
+metafile = true
+
+[[files]]
 file = "mods/clumps.pw.toml"
 hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
 file = "mods/continuity-neoforged.pw.toml"
-hash = "ca649c8bc16b12e4062bc1582c03d02a1c36dc767d42198e3301d350cd836785"
+hash = "ef1fb3783dcaed0e9abfd7452554fc62eeceadc5917fe6961cbffdd8f4ed8fde"
 metafile = true
 
 [[files]]
@@ -46,6 +59,11 @@ hash = "b5407b55aaf6beaa5d999680e6728d3bbcc08243692820b7da69cc3ee6a31af0"
 metafile = true
 
 [[files]]
+file = "mods/f3-backport.pw.toml"
+hash = "8da5f16691b0329613081a69763250ffd8a2822423b5333396bae5f030cad0eb"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
@@ -58,6 +76,16 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
+metafile = true
+
+[[files]]
+file = "mods/immersive-optimization.pw.toml"
+hash = "164e27f5786889088b07dedb2ba7642d11c4b58b10559ab374111ad3846fb65b"
+metafile = true
+
+[[files]]
+file = "mods/immersive-overlays.pw.toml"
+hash = "ed35222205696d7c7f6e6b43d863becc25ee2fffe3662af616979e5db8d7d2dd"
 metafile = true
 
 [[files]]
@@ -108,4 +136,9 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
