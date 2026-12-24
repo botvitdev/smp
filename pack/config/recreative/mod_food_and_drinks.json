@@ -1,0 +1,214 @@
+{
+    "action": "modify_tab",
+    "tab": [
+        "minecraft:food_and_drinks"
+    ],
+    "remove_items": [],
+    "add_items": [
+        "farmersdelight:cabbage",
+        "farmersdelight:tomato",
+        "farmersdelight:onion",
+        "farmersdelight:rice_panicle",
+        "farmersdelight:rice",
+        "farmersdelight:rotten_tomato",
+        "farmersdelight:fried_egg",
+        "farmersdelight:milk_bottle",
+        "farmersdelight:hot_cocoa",
+        "farmersdelight:apple_cider",
+        "farmersdelight:melon_juice",
+        "farmersdelight:tomato_sauce",
+        "farmersdelight:wheat_dough",
+        "farmersdelight:raw_pasta",
+        "farmersdelight:pumpkin_slice",
+        "farmersdelight:cabbage_leaf",
+        "farmersdelight:minced_beef",
+        "farmersdelight:beef_patty",
+        "farmersdelight:chicken_cuts",
+        "farmersdelight:cooked_chicken_cuts",
+        "farmersdelight:bacon",
+        "farmersdelight:cooked_bacon",
+        "farmersdelight:cod_slice",
+        "farmersdelight:cooked_cod_slice",
+        "farmersdelight:salmon_slice",
+        "farmersdelight:cooked_salmon_slice",
+        "farmersdelight:mutton_chops",
+        "farmersdelight:cooked_mutton_chops",
+        "farmersdelight:ham",
+        "farmersdelight:smoked_ham",
+        "farmersdelight:pie_crust",
+        "farmersdelight:apple_pie",
+        "farmersdelight:sweet_berry_cheesecake",
+        "farmersdelight:chocolate_pie",
+        "farmersdelight:cake_slice",
+        "farmersdelight:apple_pie_slice",
+        "farmersdelight:sweet_berry_cheesecake_slice",
+        "farmersdelight:chocolate_pie_slice",
+        "farmersdelight:pumpkin_pie_slice",
+        "farmersdelight:sweet_berry_cookie",
+        "farmersdelight:honey_cookie",
+        "farmersdelight:melon_popsicle",
+        "farmersdelight:glow_berry_custard",
+        "farmersdelight:fruit_salad",
+        "farmersdelight:mixed_salad",
+        "farmersdelight:nether_salad",
+        "farmersdelight:barbecue_stick",
+        "farmersdelight:egg_sandwich",
+        "farmersdelight:chicken_sandwich",
+        "farmersdelight:hamburger",
+        "farmersdelight:bacon_sandwich",
+        "farmersdelight:mutton_wrap",
+        "farmersdelight:dumplings",
+        "farmersdelight:stuffed_potato",
+        "farmersdelight:cabbage_rolls",
+        "farmersdelight:salmon_roll",
+        "farmersdelight:cod_roll",
+        "farmersdelight:kelp_roll",
+        "farmersdelight:kelp_roll_slice",
+        "farmersdelight:cooked_rice",
+        "farmersdelight:bone_broth",
+        "farmersdelight:beef_stew",
+        "farmersdelight:chicken_soup",
+        "farmersdelight:vegetable_soup",
+        "farmersdelight:fish_stew",
+        "farmersdelight:fried_rice",
+        "farmersdelight:pumpkin_soup",
+        "farmersdelight:baked_cod_stew",
+        "farmersdelight:noodle_soup",
+        "farmersdelight:onion_soup",
+        "farmersdelight:bacon_and_eggs",
+        "farmersdelight:pasta_with_meatballs",
+        "farmersdelight:pasta_with_mutton_chop",
+        "farmersdelight:mushroom_rice",
+        "farmersdelight:roasted_mutton_chops",
+        "farmersdelight:vegetable_noodles",
+        "farmersdelight:steak_and_potatoes",
+        "farmersdelight:ratatouille",
+        "farmersdelight:squid_ink_pasta",
+        "farmersdelight:grilled_salmon",
+        "farmersdelight:roast_chicken",
+        "farmersdelight:stuffed_pumpkin",
+        "farmersdelight:honey_glazed_ham",
+        "farmersdelight:shepherds_pie",
+        "farmersdelight:gleaming_salad",
+        "farmersdelight:dog_food",
+        "farmersdelight:horse_feed",
+        "modest_meals:soup",
+        {
+            "item": "modest_meals:soup",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:ramen",
+        {
+            "item": "modest_meals:ramen",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:pasta",
+        {
+            "item": "modest_meals:pasta",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:salad",
+        {
+            "item": "modest_meals:salad",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:curry",
+        {
+            "item": "modest_meals:curry",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:jam",
+        {
+            "item": "modest_meals:jam",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:sandwich",
+        {
+            "item": "modest_meals:sandwich",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:wrap",
+        {
+            "item": "modest_meals:wrap",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:pizza",
+        {
+            "item": "modest_meals:pizza",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:roll",
+        {
+            "item": "modest_meals:roll",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:pie",
+        {
+            "item": "modest_meals:pie",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:cake",
+        {
+            "item": "modest_meals:cake",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        },
+        "modest_meals:milkshake",
+        {
+            "item": "modest_meals:milkshake",
+            "components": {
+                "modest_meals:meal_contents": {
+                    "dubious": true
+                }
+            }
+        }
+    ],
+    "order": []
+}

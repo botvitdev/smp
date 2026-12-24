@@ -1,0 +1,13 @@
+name = "Reliable EMI (REMI)"
+filename = "remi-neoforge-1.21.1-4.10.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/N9WucjHL/versions/S2Tpgv5Q/remi-neoforge-1.21.1-4.10.0.jar"
+hash-format = "sha512"
+hash = "be31674aa679e106a652e30ff9f361c32808c98e488dde9099dea46e99c06cf41200ac1b3c79db355a9e46eece7c7ec99cad9f8a7cc4109f9572997e4f719ffd"
+
+[update]
+[update.modrinth]
+mod-id = "N9WucjHL"
+version = "S2Tpgv5Q"

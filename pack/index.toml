@@ -1,16 +1,160 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/emi.css"
+hash = "7ffa49781ad7f358e478f9fdce6ccb0cec21d2830fe532619f4a53cdbdb9e19d"
+
+[[files]]
 file = "config/f3-backport-client.toml"
 hash = "3ba0ea76b7f6c1f8b203441522aab46892ae60adff0615ce9ed7b6cfd2993e62"
+
+[[files]]
+file = "config/fancymenu/assets/background.png"
+hash = "1b4adb70298328af75233da3ca657142cf53973445c1d9db9215a26d59cebb88"
+
+[[files]]
+file = "config/fancymenu/assets/logo.png"
+hash = "953c194b6756941166dacb6c620b236655cb990f17ea2ec08599b5445ae0da7d"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "556341ca2abe0c846c3d5492caa38e0115bb5cb9b46179c6a3edc921a9948c3f"
+
+[[files]]
+file = "config/fancymenu/customization/options_screen_layout.txt"
+hash = "fe6752152658d01c4d4d8c3e2fcde488d57efb2f84547d51ad5c6fae14539abc"
+
+[[files]]
+file = "config/fancymenu/customization/pause_screen_layout.txt"
+hash = "e000d20364ba556cabad23e10c9426168e06c68d567bc7b11eb489c9237afc7d"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_layout.txt"
+hash = "7d07211880e48851f044adb08b425756daee1b066fc23a3460641cfbd6972949"
+
+[[files]]
+file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+hash = "3c3a66aaf04fae489c072b50a14db98d2557750764f5d9cce3473a97aeb4af1d"
+
+[[files]]
+file = "config/fancymenu/legacy_checklist.txt"
+hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+
+[[files]]
+file = "config/fancymenu/normalized_scroll_screens.json"
+hash = "9bdd808b0e3e8a7fa3f0f3b543da5905e53cf20b5bceff2a8eac542d5fec56e1"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "01384dc21b2674b9da92596efdefb1da87e0edf160ce97e8e815f0e065f93acf"
+
+[[files]]
+file = "config/fancymenu/profile.json"
+hash = "dc4d3c904a39acf409a8cfc749adf3f7a953a583102476e9eb402fbf4b22051a"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cherry_blossom.json"
+hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cozy_campfire.json"
+hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark.json"
+hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark_high_contrast.json"
+hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light.json"
+hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light_high_contrast.json"
+hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
+
+[[files]]
+file = "config/fancymenu/ui_themes/pumpkin_soup.json"
+hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
+
+[[files]]
+file = "config/fancymenu/ui_themes/purple_void.json"
+hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
+
+[[files]]
+file = "config/fancymenu/ui_themes/spooky_season.json"
+hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+
+[[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
 file = "config/immersiveoverlays.json"
 hash = "049b24bd11cb2d049086b89056072372685253647a5d51db00ab6c018076641d"
 
 [[files]]
+file = "config/recreative/mod_building_blocks.json"
+hash = "4257fdce0de951b32740776893115d843886be228950dc819695202dcd53ae70"
+
+[[files]]
+file = "config/recreative/mod_food_and_drinks.json"
+hash = "bd0153431657cc9352b0271de7c112de6e779266a52ca470d80cbda0f5140575"
+
+[[files]]
+file = "config/recreative/mod_functional_blocks.json"
+hash = "e6582d404675a1babdb5ae7732f8ba8e92ea8d83ab34e083e54e44cf4a91c712"
+
+[[files]]
+file = "config/recreative/mod_tools_and_utilities.json"
+hash = "8f9e0854dc5f63a675ce5679cd9ab1bbd21c858e11351d898fb73190199e6e6a"
+
+[[files]]
+file = "config/recreative/remove_tabs.json"
+hash = "379f8a32e84ec399c01ed35e18887b5b4a3c54599403cb2deeed4aadac5fb59b"
+
+[[files]]
+file = "config/recreative/tab_order.json"
+hash = "7182644403506464f6344c3b39311246f4303b30be2be773b34e533b0c3ca7aa"
+
+[[files]]
+file = "config/remi/remi.json"
+hash = "534012a39c9f053acc46ea39db64bf7911c537ad14752eff98886c31ade4b564"
+
+[[files]]
+file = "config/remi/stack_groups/chests.json"
+hash = "9c0848a419a37da5680178ea1de18f26e1d43296198f24b046f535cd6f0714da"
+
+[[files]]
+file = "mods/always-open-chest.pw.toml"
+hash = "e6414e4d7bc500ecac6c0ccda7d5d53cdd0019714fa267664d1aabb69ee91b36"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
+metafile = true
+
+[[files]]
 file = "mods/asphodel-api.pw.toml"
 hash = "9037d07097047c86ac09662ae6f85d5eb4c6f038b94482a0348e201799d8d1d4"
+metafile = true
+
+[[files]]
+file = "mods/better-block-entities.pw.toml"
+hash = "eb0c1e82baced061d551f83b4be1c9996029d8b6571eca5390bc0eca96b9f7a6"
+metafile = true
+
+[[files]]
+file = "mods/blueprint.pw.toml"
+hash = "4f335f04d67f9792efb4bd5aa16dae10e00901935922916f69a0cbc11737cb72"
 metafile = true
 
 [[files]]
@@ -39,8 +183,18 @@ hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
+file = "mods/disable-christmas-chests.pw.toml"
+hash = "586e12275d23a2fbffcddabae064c16312a7c6ceb6a029f88f9e516ce30cdaed"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
+metafile = true
+
+[[files]]
+file = "mods/emi.pw.toml"
+hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
 metafile = true
 
 [[files]]
@@ -56,6 +210,11 @@ metafile = true
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
 hash = "b5407b55aaf6beaa5d999680e6728d3bbcc08243692820b7da69cc3ee6a31af0"
+metafile = true
+
+[[files]]
+file = "mods/every-compat.pw.toml"
+hash = "b16d1d7ee1fc62601a209b9bd8b944c7f6d4392109cb232ec611eabd53d294b8"
 metafile = true
 
 [[files]]
@@ -119,6 +278,16 @@ hash = "0fb88137b7610b0400798961bbd9af93a9ec839ad87a90e2cdb17e022ca3e27a"
 metafile = true
 
 [[files]]
+file = "mods/modest-meals.pw.toml"
+hash = "8ea8348624035a1034cba5a31aea4e3fb3b88bcf0a8f937ca4500c9753e6c14f"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "a6d31caa637ebc8c85f504093b244a7ce715b89ffb99b2a067d9e891498df93d"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
@@ -134,8 +303,18 @@ hash = "1b6992bbce7bb400e5cc57769879c86271db2933a578afd9ea3d9f177a35a920"
 metafile = true
 
 [[files]]
+file = "mods/recreative.pw.toml"
+hash = "4ccf7370fb8f5aade03494fa4d624afa5101dcbe8fbfadccde7017b93b304fcc"
+metafile = true
+
+[[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
+metafile = true
+
+[[files]]
+file = "mods/reliable-emi.pw.toml"
+hash = "ac36ca5a149879ae654af3bdfcd456a25fa013d44d49216dd71565137bc995fb"
 metafile = true
 
 [[files]]
@@ -151,6 +330,16 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+metafile = true
+
+[[files]]
+file = "mods/tmrv.pw.toml"
+hash = "40f7d1c072b54e11492e7774835901d4f5d757b01cac54947657695f580afd3a"
+metafile = true
+
+[[files]]
+file = "mods/woodworks.pw.toml"
+hash = "9b4762398a869c1a2ccd2977a10f102f4fa272fda660c73ccae0ab19f90f1160"
 metafile = true
 
 [[files]]

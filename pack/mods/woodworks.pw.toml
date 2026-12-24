@@ -1,0 +1,13 @@
+name = "Woodworks"
+filename = "woodworks-1.21.1-4.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rv1sovni/versions/3OhqHUED/woodworks-1.21.1-4.1.1.jar"
+hash-format = "sha512"
+hash = "6738ddfa3160d4693924341eb8374f533de93714c65087d187c4ee4bc758cb68efc719dfb613dd2aa40162fbc54892a0158707bec85db1dbe5c159ef21cade26"
+
+[update]
+[update.modrinth]
+mod-id = "rv1sovni"
+version = "3OhqHUED"

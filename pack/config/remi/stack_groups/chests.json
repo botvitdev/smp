@@ -1,0 +1,7 @@
+{
+	"id": "duckybakerysmp:woodworks_chests",
+	"name": "Chests",
+	"type": "remi:regex",
+	"regex": ".*:(.*_)?chest",
+	"priority": 100
+}

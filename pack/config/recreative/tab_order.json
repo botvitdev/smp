@@ -1,0 +1,13 @@
+{
+	"action": "tab_order",
+	"order": [
+		"minecraft:building_blocks",
+		"minecraft:natural_blocks",
+		"minecraft:functional_blocks",
+		"minecraft:redstone_blocks",
+		"minecraft:tools_and_utilities",
+		"minecraft:combat",
+		"minecraft:food_and_drinks",
+		"minecraft:ingredients"
+	]
+}
