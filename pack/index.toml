@@ -133,6 +133,14 @@ file = "config/remi/stack_groups/chests.json"
 hash = "9c0848a419a37da5680178ea1de18f26e1d43296198f24b046f535cd6f0714da"
 
 [[files]]
+file = "kubejs/client_scripts/carryon.js"
+hash = "1ba35ef0a177107c0c2423671d1bc273ec2f0356a11abd790faf22d262a24874"
+
+[[files]]
+file = "kubejs/server_scripts/carryon.js"
+hash = "c56bbb86203731c8d71b178b1841c7038e2c2076f2bfc17aa09c348e6b02e1ff"
+
+[[files]]
 file = "mods/always-open-chest.pw.toml"
 hash = "e6414e4d7bc500ecac6c0ccda7d5d53cdd0019714fa267664d1aabb69ee91b36"
 metafile = true
@@ -148,6 +156,11 @@ hash = "9037d07097047c86ac09662ae6f85d5eb4c6f038b94482a0348e201799d8d1d4"
 metafile = true
 
 [[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+metafile = true
+
+[[files]]
 file = "mods/better-block-entities.pw.toml"
 hash = "eb0c1e82baced061d551f83b4be1c9996029d8b6571eca5390bc0eca96b9f7a6"
 metafile = true
@@ -155,6 +168,11 @@ metafile = true
 [[files]]
 file = "mods/blueprint.pw.toml"
 hash = "4f335f04d67f9792efb4bd5aa16dae10e00901935922916f69a0cbc11737cb72"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "047e87498c7b59186788d70211ab2e9951d0bf15231f7929715db3d646850f2b"
 metafile = true
 
 [[files]]
@@ -180,11 +198,6 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
-metafile = true
-
-[[files]]
-file = "mods/disable-christmas-chests.pw.toml"
-hash = "586e12275d23a2fbffcddabae064c16312a7c6ceb6a029f88f9e516ce30cdaed"
 metafile = true
 
 [[files]]
@@ -258,6 +271,11 @@ hash = "054a1887da4f14b791910660a2a7a2035ac1382461b881a65fe07b224c03735f"
 metafile = true
 
 [[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
@@ -315,6 +333,11 @@ metafile = true
 [[files]]
 file = "mods/reliable-emi.pw.toml"
 hash = "ac36ca5a149879ae654af3bdfcd456a25fa013d44d49216dd71565137bc995fb"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
 
 [[files]]
