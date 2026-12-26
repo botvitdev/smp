@@ -1,16 +1,14 @@
 {
-    "action": "modify_tab",
-    "tab": [
-        "minecraft:tools_and_utilities"
-    ],
-    "remove_items": [],
-    "add_items": [
-        "farmersdelight:skillet",
-        "farmersdelight:flint_knife",
-        "farmersdelight:iron_knife",
-        "farmersdelight:diamond_knife",
-        "farmersdelight:netherite_knife",
-        "farmersdelight:golden_knife"
-    ],
-    "order": []
+	"action": "modify_tab",
+	"tab": ["minecraft:tools_and_utilities"],
+	"remove_items": [],
+	"add_items": [
+		"farmersdelight:skillet",
+		"farmersdelight:flint_knife",
+		"farmersdelight:iron_knife",
+		"farmersdelight:diamond_knife",
+		"farmersdelight:netherite_knife",
+		"farmersdelight:golden_knife"
+	],
+	"order": []
 }

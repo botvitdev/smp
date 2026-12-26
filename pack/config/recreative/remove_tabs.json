@@ -1,7 +1,4 @@
 {
 	"action": "remove_tab",
-	"tabs": [
-		"minecraft:spawn_eggs",
-		"minecraft:colored_blocks"
-	]
+	"tabs": ["minecraft:spawn_eggs", "minecraft:colored_blocks"]
 }
