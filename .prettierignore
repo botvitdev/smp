@@ -1,0 +1,5 @@
+pnpm-lock.yaml
+
+# Should be automatically managed by packwiz
+pack/index.toml
+pack/pack.toml
